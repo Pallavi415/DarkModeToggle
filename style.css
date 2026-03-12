@@ -1,0 +1,38 @@
+:root{
+--bg:white;
+--text:#222;
+--card:#f4f4f4;
+}
+
+.dark{
+--bg:#121212;
+--text:#f1f1f1;
+--card:#1f1f1f;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+font-family:Segoe UI;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+transition:0.3s;
+}
+
+.app{
+background:var(--card);
+padding:40px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
